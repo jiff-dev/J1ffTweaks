@@ -1,0 +1,46 @@
+﻿<Page x:Class="J1ffTweaks.Pages.NetworkPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Background="#000010">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="25" HorizontalAlignment="Center">
+
+            <TextBlock Text="🌐 Network Optimization"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Foreground="Cyan"
+                       HorizontalAlignment="Center"
+                       Margin="0,10,0,25"/>
+
+            <Button Content="🚀 Apply Advanced TCP Optimizations"
+                    Margin="0,8"
+                    Padding="12"
+                    Click="ApplyTcp_Click"/>
+
+            <Button Content="🧹 Flush DNS &amp; Reset Winsock"
+                    Margin="0,8"
+                    Padding="12"
+                    Click="FlushDns_Click"/>
+
+            <Button Content="🕹️ Optimize Gaming Latency"
+                    Margin="0,8"
+                    Padding="12"
+                    Click="OptimizeGaming_Click"/>
+
+            <Button Content="📡 Restore Default Network Settings"
+                    Margin="0,8"
+                    Padding="12"
+                    Click="RestoreNetwork_Click"/>
+
+            <TextBlock Text="💡 Restart recommended after applying tweaks."
+                       Foreground="LightGray"
+                       FontSize="13"
+                       Margin="0,25,0,0"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

@@ -1,0 +1,102 @@
+﻿<Page x:Class="J1ffTweaks.Pages.ServicePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Title="Service Tweaks"
+      Background="#0A0A0A">
+
+    <Grid>
+        <!-- Background Glow -->
+        <Grid.Effect>
+            <DropShadowEffect BlurRadius="50" ShadowDepth="0" Color="#00FFFF" Opacity="0.4"/>
+        </Grid.Effect>
+
+        <!-- Header -->
+        <TextBlock Text="🧠 J1FF TWEAKS – SERVICES"
+                   Foreground="#00FFFF"
+                   FontSize="26"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0,25,0,0"/>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="0,100,0,20">
+            <StackPanel HorizontalAlignment="Center" Width="600">
+
+                <!-- PERFORMANCE -->
+                <Button Content="🚀 Performance Boost"
+                        Click="Performance_Click"
+                        Background="#001F1F"
+                        Foreground="#00FFFF"
+                        FontSize="16"
+                        FontWeight="Bold"
+                        BorderBrush="#00FFFF"
+                        BorderThickness="2"
+                        Margin="0,0,0,10"
+                        Padding="10"/>
+
+                <!-- SPEED MODE -->
+                <Button Content="⚡ Extreme Speed Mode"
+                        Click="SpeedMode_Click"
+                        Background="#001F1F"
+                        Foreground="#00FFFF"
+                        FontSize="16"
+                        FontWeight="Bold"
+                        BorderBrush="#00FFFF"
+                        BorderThickness="2"
+                        Margin="0,0,0,10"
+                        Padding="10"/>
+
+                <!-- OPTIMIZE STARTUP -->
+                <Button Content="🧰 Optimize Startup"
+                        Click="OptimizeStartup_Click"
+                        Background="#001F1F"
+                        Foreground="#00FFFF"
+                        FontSize="16"
+                        FontWeight="Bold"
+                        BorderBrush="#00FFFF"
+                        BorderThickness="2"
+                        Margin="0,0,0,10"
+                        Padding="10"/>
+
+                <!-- SMOOTH EXPERIENCE -->
+                <Button Content="🌈 Smooth Experience"
+                        Click="Smooth_Click"
+                        Background="#001F1F"
+                        Foreground="#00FFFF"
+                        FontSize="16"
+                        FontWeight="Bold"
+                        BorderBrush="#00FFFF"
+                        BorderThickness="2"
+                        Margin="0,0,0,10"
+                        Padding="10"/>
+
+                <!-- PRIVACY BOOST -->
+                <Button Content="🔒 Privacy Enhancer"
+                        Click="Privacy_Click"
+                        Background="#001F1F"
+                        Foreground="#00FFFF"
+                        FontSize="16"
+                        FontWeight="Bold"
+                        BorderBrush="#00FFFF"
+                        BorderThickness="2"
+                        Margin="0,0,0,10"
+                        Padding="10"/>
+
+                <!-- RESTORE -->
+                <Button Content="♻️ Restore Defaults"
+                        Click="Restore_Click"
+                        Background="#001F1F"
+                        Foreground="#00FFFF"
+                        FontSize="16"
+                        FontWeight="Bold"
+                        BorderBrush="#00FFFF"
+                        BorderThickness="2"
+                        Margin="0,0,0,10"
+                        Padding="10"/>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>

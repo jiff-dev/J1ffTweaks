@@ -1,0 +1,88 @@
+﻿<Page x:Class="J1ffTweaks.Pages.RestorePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Title="Restore - J1ff Tweaks"
+      Background="#080808">
+
+    <Grid Margin="20">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="450">
+
+                <TextBlock Text="🛠 System Restore &amp; Health"
+                           FontSize="28"
+                           FontWeight="Bold"
+                           Foreground="#39FF14"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,25"/>
+
+                <Button Content="💾 Create Restore Point"
+                        Click="CreateRestorePoint_Click"
+                        FontSize="18"
+                        Margin="0,5,0,5"
+                        Background="#101010"
+                        Foreground="Lime"
+                        BorderBrush="#39FF14"
+                        BorderThickness="1"
+                        Height="45"/>
+
+                <Button Content="♻️ Restore Last System Point"
+                        Click="RestoreLastPoint_Click"
+                        FontSize="18"
+                        Margin="0,5,0,5"
+                        Background="#101010"
+                        Foreground="Lime"
+                        BorderBrush="#39FF14"
+                        BorderThickness="1"
+                        Height="45"/>
+
+                <Button Content="🔍 Run SFC / Scannow"
+                        Click="RunSFC_Click"
+                        FontSize="18"
+                        Margin="0,5,0,5"
+                        Background="#101010"
+                        Foreground="Lime"
+                        BorderBrush="#39FF14"
+                        BorderThickness="1"
+                        Height="45"/>
+
+                <Button Content="🧩 Run DISM Health Restore"
+                        Click="RunDISM_Click"
+                        FontSize="18"
+                        Margin="0,5,0,5"
+                        Background="#101010"
+                        Foreground="Lime"
+                        BorderBrush="#39FF14"
+                        BorderThickness="1"
+                        Height="45"/>
+
+                <Button Content="💿 Run CHKDSK"
+                        Click="RunCHKDSK_Click"
+                        FontSize="18"
+                        Margin="0,5,0,5"
+                        Background="#101010"
+                        Foreground="Lime"
+                        BorderBrush="#39FF14"
+                        BorderThickness="1"
+                        Height="45"/>
+
+                <TextBox x:Name="OutputBox"
+                         Margin="0,20,0,0"
+                         FontSize="14"
+                         TextWrapping="Wrap"
+                         Height="160"
+                         Foreground="Lime"
+                         Background="#0F0F0F"
+                         BorderBrush="#39FF14"
+                         BorderThickness="1"
+                         VerticalScrollBarVisibility="Auto"
+                         IsReadOnly="True"
+                         Text="System status and logs will appear here..." />
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
+    

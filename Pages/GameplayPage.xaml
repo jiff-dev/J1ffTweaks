@@ -1,0 +1,75 @@
+﻿<Page x:Class="J1ffTweaks.Pages.GameplayPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Title="Gameplay Tweaks"
+      Background="#0A0A0A">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20">
+            <StackPanel Orientation="Vertical"
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Center"
+                        Width="420">
+
+                <TextBlock Text="🎮 Gameplay Tweaks"
+                           FontSize="26"
+                           FontWeight="Bold"
+                           Foreground="Lime"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,20"/>
+
+                <Button Content="⚡ Enable Game Mode"
+                        Click="EnableGameMode_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🧹 Disable Game DVR / Xbox Bar"
+                        Click="DisableGameDVR_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🧠 Optimize Input Latency"
+                        Click="OptimizeLatency_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🚀 Boost GPU Scheduling"
+                        Click="BoostGPUScheduling_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🎯 Maximize FPS &amp; Frame Consistency"
+                        Click="MaximizeFPS_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🔁 Restore Gameplay Defaults"
+                        Click="RestoreGameplayDefaults_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

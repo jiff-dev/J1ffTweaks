@@ -1,0 +1,75 @@
+﻿<Page x:Class="J1ffTweaks.Pages.CleanupPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      Title="Cleanup Tweaks"
+      Background="#0A0A0A">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="20">
+            <StackPanel Orientation="Vertical"
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Center"
+                        Width="420">
+
+                <TextBlock Text="🧹 System Cleanup"
+                           FontSize="26"
+                           FontWeight="Bold"
+                           Foreground="Lime"
+                           HorizontalAlignment="Center"
+                           Margin="0,0,0,20"/>
+
+                <Button Content="🗑 Clear Temp Files"
+                        Click="ClearTemp_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🧩 Clear Prefetch &amp; Cache"
+                        Click="ClearCache_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="⚙ Clean Windows Update Cache"
+                        Click="ClearUpdateCache_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🧾 Delete Crash Dumps &amp; Logs"
+                        Click="ClearLogs_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🧠 Free Memory &amp; Page File"
+                        Click="FreeMemory_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+                <Button Content="🔁 Full Cleanup (All in One)"
+                        Click="FullCleanup_Click"
+                        Margin="0,8"
+                        Height="45"
+                        FontSize="16"
+                        Background="#101010"
+                        Foreground="Lime"/>
+
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>
